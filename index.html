@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Materializing Green Capitalism</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&family=Playfair+Display:italic&family=JetBrains+Mono&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'acid-green': '#ccff00',
+                        'industrial-red': '#ef4444',
+                        'bg-dark': '#0a0a0a',
+                        'panel-dark': '#111111',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace'],
+                        serif: ['Playfair Display', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { background-color: #0a0a0a; color: #f0f0f0; }
+        .massive-heading { font-size: clamp(3rem, 10vw, 7rem); line-height: 0.85; letter-spacing: -0.05em; text-transform: uppercase; font-weight: 900; }
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #0a0a0a; }
+        ::-webkit-scrollbar-thumb { background: #333; }
+        ::-webkit-scrollbar-thumb:hover { background: #ccff00; }
+    </style>
+</head>
+<body class="font-sans antialiased">
+
+    <!-- Header Section -->
+    <header class="relative min-h-screen flex flex-col justify-end p-8 md:p-16 border-b border-acid-green overflow-hidden">
+        <!-- Background Overlay -->
+        <div class="absolute inset-0 opacity-10 bg-center bg-cover grayscale" style="background-image: url('https://images.unsplash.com/photo-1594814171200-fe79b439d070?auto=format&fit=crop&q=80&w=2000');"></div>
+        
+        <div class="relative z-10 flex flex-col md:flex-row justify-between items-end gap-12 w-full max-w-7xl mx-auto">
+            <div class="flex flex-col">
+                <h1 class="massive-heading text-acid-green">
+                    Green<br>Capitalism
+                </h1>
+                <p class="mt-6 font-mono text-sm tracking-widest uppercase opacity-60">
+                    UK Battery Governance Loop // 2025-2026 Investigation
+                </p>
+            </div>
+            <div class="text-right max-w-md">
+                <p class="text-[10px] font-mono uppercase text-acid-green mb-3 tracking-[0.3em]">Project Abstract</p>
+                <p class="text-xl md:text-2xl leading-snug font-light italic opacity-80">
+                    A socio-technical investigation into the friction between infinite economic growth and the material reality of physical waste.
+                </p>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-5xl mx-auto px-8 py-24 space-y-48">
+        
+        <!-- Section 01 -->
+        <section id="production" class="relative">
+            <div class="flex items-end gap-3 mb-12">
+                <span class="text-[50px] font-serif italic text-acid-green leading-none">01.</span>
+                <h2 class="text-2xl font-bold uppercase tracking-tight pb-2 border-b border-zinc-800 flex-1">Production Spine</h2>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-16 items-start">
+                <div class="space-y-8 text-white/70 text-lg leading-relaxed">
+                    <p>
+                        The UK battery landscape is defined by the <span class="text-acid-green font-bold underline decoration-acid-green/50 underline-offset-4">Sunderland Axis</span>. With over <span class="text-white font-medium">£6.6 billion</span> in investment, the State has moved to 'de-risk' capital expansion under the guise of green sovereignty.
+                    </p>
+                    <div class="flex items-center gap-4 group cursor-pointer inline-flex">
+                        <div class="w-12 h-12 rounded-full border border-acid-green flex items-center justify-center group-hover:bg-acid-green transition-all">
+                            <span class="text-acid-green group-hover:text-black">→</span>
+                        </div>
+                        <span class="font-mono text-[10px] uppercase text-acid-green tracking-widest">Logistics Map // Access Node</span>
+                    </div>
+                </div>
+                
+                <div class="aspect-video bg-panel-dark border border-zinc-800 relative flex items-center justify-center overflow-hidden">
+                    <div class="absolute inset-0 opacity-10 bg-[radial-gradient(#ccff00_1px,transparent_1px)] bg-[length:12px_12px]"></div>
+                    <div class="absolute top-4 left-4 p-2 border border-acid-green/30 bg-black/40 backdrop-blur-sm">
+                        <p class="font-mono text-[8px] text-acid-green uppercase">Fig_01: Sunderland_Giga_Axis</p>
+                    </div>
+                    <span class="text-acid-green/20 text-4xl">MAP</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 02 -->
+        <section id="fieldwork">
+            <div class="flex items-end gap-3 mb-16">
+                <span class="text-[50px] font-serif italic text-acid-green leading-none">02.</span>
+                <h2 class="text-2xl font-bold uppercase tracking-tight pb-2 border-b border-zinc-800 flex-1">Retail Friction</h2>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-16">
+                <div class="aspect-[4/5] bg-panel-dark border border-zinc-800 relative group overflow-hidden">
+                    <div class="h-full flex items-center justify-center bg-zinc-900/50">
+                         <div class="w-24 h-24 border border-acid-green/20 rotate-12 flex items-center justify-center">
+                            <span class="font-mono text-[10px] text-acid-green/50 uppercase -rotate-12">Field_Video</span>
+                         </div>
+                    </div>
+                    <div class="absolute inset-x-0 bottom-0 bg-acid-green text-black font-bold text-xs uppercase p-4 italic">
+                        "The aesthetics of neglect ensure the primary logic of space remains consumption, not circularity."
+                    </div>
+                </div>
+
+                <div class="flex flex-col justify-center space-y-8">
+                    <h3 class="text-acid-green font-mono text-[11px] uppercase tracking-[0.3em] font-bold">Ethnographic Survey // Southampton</h3>
+                    <p class="text-white/80 text-xl leading-snug">
+                        Fieldwork in <span class="text-acid-green font-bold">Southampton Retail Hubs</span> reveals a paradox: recycling points are marginalized, tucked behind cleaning equipment in unlit corners.
+                    </p>
+                    <div class="p-6 bg-industrial-red/5 border border-industrial-red/20 flex gap-6">
+                        <div class="text-industrial-red font-bold text-2xl">!</div>
+                        <p class="text-sm text-zinc-400">The consumer must actively "disrupt" the shopping flow to act ecologically. The architecture actively discourages this disruption.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 03 -->
+        <section id="data">
+            <div class="flex items-end gap-3 mb-16">
+                <span class="text-[50px] font-serif italic text-acid-green leading-none">03.</span>
+                <h2 class="text-2xl font-bold uppercase tracking-tight pb-2 border-b border-zinc-800 flex-1">Physics of Failure</h2>
+            </div>
+
+            <div class="border border-zinc-800 bg-panel-dark overflow-hidden">
+                <table class="w-full text-left font-mono text-sm border-collapse">
+                    <thead>
+                        <tr class="bg-black border-b border-acid-green/20">
+                            <th class="p-6 text-[10px] text-acid-green uppercase tracking-[0.2em]">Metric</th>
+                            <th class="p-6 text-[10px] text-acid-green uppercase tracking-[0.2em]">Value</th>
+                            <th class="p-6 text-[10px] text-acid-green uppercase tracking-[0.2em]">Interpretation</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-zinc-800">
+                        <tr>
+                            <td class="p-6 text-zinc-500 uppercase">Market Placement</td>
+                            <td class="p-6 text-industrial-red font-bold">+12% YoY</td>
+                            <td class="p-6 text-zinc-600 italic">Infinite expansion of commodity production.</td>
+                        </tr>
+                        <tr>
+                            <td class="p-6 text-zinc-500 uppercase">Collection Rate</td>
+                            <td class="p-6 text-white text-lg">45.11%</td>
+                            <td class="p-6 text-zinc-600 italic">The physical bottleneck of individual responsibility.</td>
+                        </tr>
+                        <tr>
+                            <td class="p-6 text-zinc-500 uppercase">Energy Gap</td>
+                            <td class="p-6 text-industrial-red font-bold">55 GWh</td>
+                            <td class="p-6 text-zinc-600 italic">Production speed exceeds circular capacity.</td>
+                        </tr>
+                        <tr>
+                            <td class="p-6 text-zinc-500 uppercase">Governance Void</td>
+                            <td class="p-6 text-acid-green font-bold">CRITICAL</td>
+                            <td class="p-6 text-zinc-600 italic">Systemic blindspot in the 2026 data stream.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Section 04 -->
+        <section id="conclusion" class="pb-32">
+            <div class="flex items-end gap-3 mb-16">
+                <span class="text-[50px] font-serif italic text-acid-green leading-none">04.</span>
+                <h2 class="text-2xl font-bold uppercase tracking-tight pb-2 border-b border-zinc-800 flex-1">Beyond the Map</h2>
+            </div>
+            <div class="max-w-3xl">
+                <p class="text-2xl font-light text-zinc-300 leading-relaxed">
+                    The <span class="text-industrial-red font-medium italic underline decoration-industrial-red/30 underline-offset-8">55% of batteries</span> that vanish from the data stream represent the externalized costs of Green Capitalism. 
+                </p>
+                <div class="mt-16 p-12 bg-panel-dark border-t-4 border-industrial-red">
+                    <p class="text-xl md:text-2xl font-medium leading-tight text-white italic">
+                        Current UK policy manages the <span class="text-zinc-500">consequences</span> of waste but refuses to address the <span class="text-acid-green">cause</span>: a capitalist logic that requires the production of waste as a byproduct of growth.
+                    </p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Verdict Bar -->
+    <div class="fixed bottom-0 left-0 w-full h-16 bg-acid-green text-black z-50 flex items-center px-8 justify-between">
+        <span class="font-black uppercase tracking-widest text-[10px] md:text-xs">Verdict 2026: Externalized Costs of Expansion</span>
+        <div class="hidden md:flex gap-4">
+            <span class="border border-black px-2 py-1 text-[10px] font-mono font-bold">55% DATA BLINDSPOT</span>
+            <span class="bg-black text-acid-green px-2 py-1 text-[10px] font-mono font-bold italic uppercase">S-M Axis: Alert</span>
+        </div>
+    </div>
+
+</body>
+</html>
